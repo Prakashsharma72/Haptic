@@ -1,0 +1,918 @@
+<head><link rel="stylesheet" href="haptic.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Haptic — enterprise accessibility platform for publishers, universities and L&amp;D teams. Contact us for assessments, remediation and certification.">
+<link rel="canonical" href="https://test-haptic.bylinelms.com/">
+<title>Haptic — Accessibility Platform by Legato</title>
+ </head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand" onclick="showPage('home')">
+      <div class="brand-text">
+        <span class="hap">hap</span><span style="display:inline-block;position:relative;width:20px;height:20px;vertical-align:middle;margin:0 1px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" style="position:absolute;top:0;left:0;">
+            <circle cx="10" cy="10" r="10" fill="#FFC425"></circle>
+            <circle cx="10" cy="4.5" r="2" fill="#1A3D1F"></circle>
+            <rect x="5.5" y="8" width="9" height="2.5" rx="1.25" fill="#1A3D1F"></rect>
+            <rect x="5.5" y="12" width="4" height="2.5" rx="1.25" fill="#1A3D1F"></rect>
+            <rect x="10.5" y="12" width="4" height="2.5" rx="1.25" fill="#1A3D1F"></rect>
+          </svg>
+        </span><span class="tic">c</span>
+      </div>
+      <span class="brand-sub">by Legato</span>
+    </div>
+    <button class="nav-toggle" onclick="toggleMobileNav()"><i class="ti ti-menu-2"></i></button>
+    <div class="navlinks" id="navlinks">
+      <!-- <button class="parent-link" onclick="window.location.href=''"><i class="ti ti-arrow-up-left" style="font-size:11px;"></i> Legato</button> -->
+      <button onclick="showPage('home')" data-page="home">Home</button>
+      <button onclick="showPage('platform')" data-page="platform">Platform</button>
+      <button onclick="showPage('howitworks')" data-page="howitworks">How it works</button>
+      <button onclick="showPage('audiences')" data-page="audiences">Who it's for</button>
+      <button onclick="showPage('regulatory')" data-page="regulatory">Regulatory</button>
+      <button onclick="showPage('arabic')" data-page="arabic">Arabic</button>
+      <button onclick="showPage('contact')" class="nav-cta">Talk to us</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HOME ==================== -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <svg class="art" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#1A3D1F" stroke-width="1" opacity="0.05">
+        <circle cx="980" cy="250" r="180"></circle><circle cx="980" cy="250" r="120"></circle><circle cx="980" cy="250" r="60"></circle>
+        <circle cx="980" cy="250" r="8" fill="#1A3D1F" stroke="none"></circle>
+      </g>
+      <g fill="none" stroke="#F5B800" stroke-width="1" opacity="0.08" stroke-dasharray="5 4">
+        <circle cx="980" cy="250" r="220"></circle>
+      </g>
+    </svg>
+    <div class="hero-inner layer">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="rule"></span> Accessibility platform</div>
+          <h1>Accessible education is not a feature. It is <em>the standard</em>.</h1>
+          <p class="hero-desc">Haptic is an enterprise accessibility platform that helps publishers, universities and corporate L&amp;D teams assess, remediate, verify and certify their digital learning content — at scale, to an auditable standard, within a managed and repeatable workflow.</p>
+          <div class="hero-actions">
+            <button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button>
+            <button class="btn-ghost" onclick="showPage('platform')">Explore the platform</button>
+          </div>
+        </div>
+        <div class="scenario-card">
+          <div class="sc-header">
+            <div class="sc-icon-wrap"><i class="ti ti-alert-triangle"></i></div>
+            <span class="sc-title">Three scenarios. All routine.</span>
+          </div>
+          <div class="sc-body">
+            <div class="sc-scenario">
+              <div class="sc-label">Publisher</div>
+              <p>A courseware contract was flagged by a university's legal team three weeks before renewal. Not because the content was poor — because no one had ever run an accessibility check.</p>
+            </div>
+            <div class="sc-scenario">
+              <div class="sc-label">Institution</div>
+              <p>A student cannot read the PDF assigned last week. Not because they lack the ability — because the file was exported without semantic tags and the reading order breaks apart for a screen reader.</p>
+            </div>
+            <div class="sc-stat">
+              <div class="sc-stat-n">1.3B</div>
+              <div class="sc-stat-l">people live with some form of disability — approximately 16% of the global population. They are enrolled. They are in your content.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stripe">
+    <div class="stat"><div class="n">WCAG 2.1 AA</div><div class="l">Primary benchmark — global standard</div></div>
+    <div class="stat"><div class="n">6-stage</div><div class="l">Managed lifecycle: Upload → Certify</div></div>
+    <div class="stat"><div class="n">Arabic</div><div class="l">RTL, BIDI &amp; diacritics — native capability</div></div>
+    <div class="stat"><div class="n">Multi-reg</div><div class="l">ADA · EAA · AODA · TDRA · CST</div></div>
+  </div>
+
+  <!-- THE LIFECYCLE -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div>
+          <div class="sec-eyebrow">The Haptic lifecycle</div>
+          <h2>From content ingestion to <em>certified conformance</em>.</h2>
+          <p class="lead">Haptic is not an automated scanner that generates a report and considers the job done. It is a managed six-stage workflow — because automated scanning catches only 30–40% of WCAG failures. The rest require structured human evaluation.</p>
+        </div>
+      </div>
+      <div class="lifecycle">
+        <div class="lc-step">
+          <div class="lc-num">01</div>
+          <div class="lc-name">Upload</div>
+          <div class="lc-desc">Content ingested across formats: PDFs, EPUB, HTML courses, SCORM/xAPI packages, video, simulations, third-party tools.</div>
+        </div>
+        <div class="lc-step">
+          <div class="lc-num">02</div>
+          <div class="lc-name">Assess</div>
+          <div class="lc-desc">Layered evaluation: automated detection of machine-identifiable failures + structured human review of criteria requiring contextual judgment.</div>
+        </div>
+        <div class="lc-step">
+          <div class="lc-num">03</div>
+          <div class="lc-name">Report</div>
+          <div class="lc-desc">Detailed, standards-aligned documentation. Findings mapped. Severity classified. Remediation guidance specific and actionable.</div>
+        </div>
+        <div class="lc-step active-step">
+          <div class="lc-num">04</div>
+          <div class="lc-name">Remediate</div>
+          <div class="lc-badge">Human-led</div>
+          <div class="lc-desc">Issues prioritised by severity. Ownership assigned. Progress tracked. Deadlines set — for distributed teams across production, ID, technology, and legal.</div>
+        </div>
+        <div class="lc-step">
+          <div class="lc-num">05</div>
+          <div class="lc-name">Verify</div>
+          <div class="lc-desc">Remediated content re-evaluated against the same criteria. Confirms fixes are complete and conformant — not assumed.</div>
+        </div>
+        <div class="lc-step">
+          <div class="lc-num">06</div>
+          <div class="lc-name">Certify</div>
+          <div class="lc-desc">Verified content receives formal accessibility certification — timestamped, criteria-mapped, version-specific, audit-ready.</div>
+        </div>
+      </div>
+      <div style="margin-top:32px;text-align:center;"><button class="btn-green" onclick="showPage('howitworks')">See how each stage works <i class="ti ti-arrow-right"></i></button></div>
+    </div>
+  </div>
+
+  <!-- PLATFORM PREVIEW -->
+  <div class="section bone">
+    <div class="section-inner">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div>
+          <div class="sec-eyebrow">Platform capabilities</div>
+          <h2>Four capabilities. <em>One auditable record.</em></h2>
+          <p class="lead">Every capability feeds the next. Assessment findings drive remediation. Remediation is verified. Verification produces certification. The audit trail is unbroken.</p>
+        </div>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <div class="cap-ico"><i class="ti ti-search"></i></div>
+          <h3>Accessibility evaluation</h3>
+          <p>Automated scanning across all supported content types, with findings mapped to WCAG 2.1 AA success criteria. For PDF content — still the dominant academic format globally — Haptic examines the full structural architecture: tag tree integrity, heading hierarchy, table markup, image alt text, and language specification.</p>
+          <ul class="cap-list">
+            <li><i class="ti ti-check"></i> Missing semantic tags &amp; broken reading order</li>
+            <li><i class="ti ti-check"></i> Unlabelled form fields &amp; insufficient colour contrast</li>
+            <li><i class="ti ti-check"></i> Missing alt text, inaccessible tables, absent keyboard navigation</li>
+            <li><i class="ti ti-check"></i> ARIA implementation failures</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <div class="cap-ico amber-bg"><i class="ti ti-list-check"></i></div>
+          <h3>Remediation workflow</h3>
+          <p>Accessibility becomes a managed process, not a one-time event. Issues prioritised by severity with ownership assigned across individuals, teams and external vendors — so accountability is never lost between departments.</p>
+          <ul class="cap-list">
+            <li><i class="ti ti-check"></i> Severity classification &amp; priority queue</li>
+            <li><i class="ti ti-check"></i> Ownership &amp; assignment tracking</li>
+            <li><i class="ti ti-check"></i> Progress monitoring dashboard with deadline management</li>
+            <li><i class="ti ti-check"></i> Re-testing and sign-off functionality</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <div class="cap-ico"><i class="ti ti-file-certificate"></i></div>
+          <h3>Reporting &amp; documentation</h3>
+          <p>VPAT / Accessibility Conformance Report (ACR)-level output. Exportable, stakeholder-ready reports suitable for procurement, legal review and institutional governance. A single assessment can produce documentation relevant to multiple regulatory frameworks simultaneously.</p>
+          <ul class="cap-list">
+            <li><i class="ti ti-check"></i> VPAT / ACR-level conformance documentation</li>
+            <li><i class="ti ti-check"></i> Full audit trail with version history</li>
+            <li><i class="ti ti-check"></i> ADA, EAA, AODA &amp; TDRA — one assessment, multiple outputs</li>
+            <li><i class="ti ti-check"></i> Timestamped certification of accessibility readiness</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <div class="cap-ico amber-bg"><i class="ti ti-sparkles"></i></div>
+          <h3>AI-assisted analysis</h3>
+          <p>Pattern recognition and issue identification at scale — accelerating initial assessment across large content catalogs. AI is a tool within the platform, not the platform itself. Human accountability, structured methodology and documented traceability remain central.</p>
+          <ul class="cap-list">
+            <li><i class="ti ti-check"></i> Large-catalogue pattern recognition</li>
+            <li><i class="ti ti-check"></i> AI accelerates — humans decide</li>
+            <li><i class="ti ti-check"></i> Every finding is human-reviewable &amp; standards-mapped</li>
+            <li><i class="ti ti-check"></i> Never an opaque algorithmic verdict</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PULL QUOTE -->
+  <div class="section white" style="padding-top:0;padding-bottom:0;">
+    <div class="section-inner" style="padding:0 0 80px;">
+      <div class="pull-quote">
+        <div class="pq-mark">"</div>
+        <div class="pq-text">Publishers can ship with confidence. Institutions can adopt with confidence. And every learner — regardless of ability, language, geography, or the assistive technology they rely on — can <em>engage with knowledge without being stopped at the door</em>.</div>
+        <div class="pq-source">Haptic · Product information sheet · 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHO FOR -->
+  <div class="section dark">
+    <svg class="art" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04">
+        <circle cx="160" cy="240" r="160"></circle><circle cx="160" cy="240" r="100"></circle><circle cx="160" cy="240" r="40"></circle>
+      </g>
+    </svg>
+    <div class="section-inner layer">
+      <div class="sec-head">
+        <div class="sec-num" style="color:#4A6A4B;">03</div>
+        <div>
+          <div class="sec-eyebrow" style="color:rgba(245,184,0,0.8);">Who uses Haptic</div>
+          <h2 style="color:var(--bone);">Every organisation that <em style="color:var(--amber);">ships digital content</em>.</h2>
+          <p class="lead" style="color:rgba(255,255,255,0.6);">The organisations that need Haptic most are those with the largest gaps between what they believe about their content's accessibility and what their learners actually experience.</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;position:relative;z-index:1;">
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:14px;padding:28px;cursor:pointer;transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(245,184,0,0.35)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'" onclick="showPage('audiences')">
+          <i class="ti ti-book-2" style="font-size:26px;color:var(--amber);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;color:var(--bone);margin-bottom:8px;">Academic publishers</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Embed accessibility into the production pipeline — not as retroactive remediation under legal pressure, but as a quality standard built into how content is shipped.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:14px;padding:28px;cursor:pointer;transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(245,184,0,0.35)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'" onclick="showPage('audiences')">
+          <i class="ti ti-school" style="font-size:26px;color:var(--amber);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;color:var(--bone);margin-bottom:8px;">Universities &amp; colleges</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Turn procurement decisions from assumptions into evidence. Before any LMS tool, courseware package or digitisation project deploys to thousands of students.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:14px;padding:28px;cursor:pointer;transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(245,184,0,0.35)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'" onclick="showPage('audiences')">
+          <i class="ti ti-briefcase" style="font-size:26px;color:var(--amber);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;color:var(--bone);margin-bottom:8px;">Corporate L&amp;D teams</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Workplace learning has the same accessibility obligations as education. Every employee with a disability attempting to complete your compliance training deserves content that works.</p>
+        </div>
+      </div>
+      <div style="margin-top:32px;"><button class="btn-ghost-light" onclick="showPage('audiences')">See all audiences <i class="ti ti-arrow-right"></i></button></div>
+    </div>
+  </div>
+
+  <!-- REGULATORY TEASER -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div>
+          <div class="sec-eyebrow">The regulatory reality</div>
+          <h2>A global standard is <em>taking shape</em>.</h2>
+          <p class="lead">What began as civil rights legislation in the United States has become a global regulatory convergence around a single technical benchmark: WCAG 2.1 Level AA. The direction is unmistakable. The learners who need accessible content are not waiting for legislation to catch up.</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px;">
+        <div style="padding:18px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <div style="font-size:20px;margin-bottom:8px;">🇺🇸</div>
+          <div style="font-size:13px;font-weight:500;">United States</div>
+          <div style="font-size:11px;color:var(--faint);margin-top:4px;">ADA Title II · Section 504 · WCAG 2.1 AA</div>
+        </div>
+        <div style="padding:18px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <div style="font-size:20px;margin-bottom:8px;">🇪🇺</div>
+          <div style="font-size:13px;font-weight:500;">European Union</div>
+          <div style="font-size:11px;color:var(--faint);margin-top:4px;">EAA · EN 301 549 · WCAG 2.1 AA</div>
+        </div>
+        <div style="padding:18px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <div style="font-size:20px;margin-bottom:8px;">🇦🇪</div>
+          <div style="font-size:13px;font-weight:500;">UAE</div>
+          <div style="font-size:11px;color:var(--faint);margin-top:4px;">TDRA Guidelines · Smart Dubai · WCAG 2.1 AA</div>
+        </div>
+        <div style="padding:18px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <div style="font-size:20px;margin-bottom:8px;">🇨🇦</div>
+          <div style="font-size:13px;font-weight:500;">Canada</div>
+          <div style="font-size:11px;color:var(--faint);margin-top:4px;">AODA · Accessible Canada Act · WCAG 2.0 AA</div>
+        </div>
+        <div style="padding:18px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <div style="font-size:20px;margin-bottom:8px;">🌍</div>
+          <div style="font-size:13px;font-weight:500;">Global</div>
+          <div style="font-size:11px;color:var(--faint);margin-top:4px;">UN CRPD · 186 nations · WCAG 2.1 AA aligned</div>
+        </div>
+      </div>
+      <div style="margin-top:32px;"><button class="btn-ghost" onclick="showPage('regulatory')">Full regulatory landscape <i class="ti ti-arrow-right"></i></button></div>
+    </div>
+  </div>
+
+  <div class="cta-band" style="background:var(--bone);">
+    <svg class="art" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#1A3D1F" stroke-width="1" opacity="0.055">
+        <circle cx="600" cy="340" r="260"></circle><circle cx="600" cy="340" r="180"></circle>
+      </g>
+    </svg>
+    <h2>Accessible content is <em>better content</em>.</h2>
+    <p>Captions help non-native speakers. Clear structure helps every reader. Well-tagged PDFs are more searchable and more durable. The choices that make content accessible tend to make it better for everyone.</p>
+    <div class="cta-actions">
+      <button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button>
+      <button class="btn-ghost" onclick="showPage('platform')">Explore the platform</button>
+    </div>
+  </div>
+
+  <footer><div class="foot-inner"><div class="foot-top">
+    <div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform for publishers, universities and L&amp;D teams. A Legato product.</p></div>
+    <div class="foot-col"><h4>Platform</h4><a onclick="showPage('platform')">Evaluation</a><a onclick="showPage('platform')">Remediation</a><a onclick="showPage('platform')">Reporting</a><a onclick="showPage('platform')">AI analysis</a></div>
+    <div class="foot-col"><h4>Explore</h4><a onclick="showPage('howitworks')">How it works</a><a onclick="showPage('audiences')">Who it's for</a><a onclick="showPage('regulatory')">Regulatory</a><a onclick="showPage('arabic')">Arabic</a></div>
+    <!-- <div class="foot-col"><h4>Company</h4><a href="" target="_blank">Legato</a><a>Bylearnings</a><a onclick="showPage('contact')">Contact</a></div> -->
+  </div><div class="foot-bottom"><span>© 2026 Haptic · A Legato product · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== PLATFORM ==================== -->
+<div class="page" id="page-platform">
+  <div style="padding:72px 40px 56px;background:var(--bone);border-bottom:0.5px solid var(--border);position:relative;overflow:hidden;">
+    <svg class="art" viewBox="0 0 1200 380" aria-hidden="true">
+      <g fill="none" stroke="#1A3D1F" stroke-width="1" opacity="0.05">
+        <circle cx="980" cy="190" r="150"></circle><circle cx="980" cy="190" r="90"></circle>
+      </g>
+    </svg>
+    <div class="section-inner layer">
+      <div class="eyebrow"><span class="rule"></span> Platform capabilities</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;">Assessment that's <em style="font-style:italic;color:var(--greenmd);">defensible</em>. Remediation that's <em style="font-style:italic;color:var(--greenmd);">managed</em>.</h1>
+      <p style="font-size:16px;color:var(--mute);max-width:600px;margin-top:20px;line-height:1.72;">Haptic is built around the reality that automated scanning catches only 30–40% of WCAG failures. The rest require human judgment. Our platform manages both — and documents every step.</p>
+    </div>
+  </div>
+
+  <!-- CONTENT TYPES -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">01</div><div>
+        <div class="sec-eyebrow">Content coverage</div>
+        <h2>Every format your <em>learners encounter</em>.</h2>
+        <p class="lead">Haptic evaluates content across every format used in digital education — not just PDFs, but the full range of content types that constitute a modern learning environment.</p>
+      </div></div>
+      <div class="ct-grid">
+        <div class="ct"><i class="ti ti-file-type-pdf"></i><div><div class="ct-name">PDF documents</div><div class="ct-desc">Tag trees, heading hierarchy, reading order, alt text, tables, forms</div></div></div>
+        <div class="ct"><i class="ti ti-device-laptop"></i><div><div class="ct-name">SCORM / xAPI packages</div><div class="ct-desc">eLearning courses — Articulate, Lectora, HTML5</div></div></div>
+        <div class="ct"><i class="ti ti-book"></i><div><div class="ct-name">EPUB / digital books</div><div class="ct-desc">EPUB 3 accessibility — structure, navigation, media</div></div></div>
+        <div class="ct"><i class="ti ti-html"></i><div><div class="ct-name">HTML / LMS pages</div><div class="ct-desc">Web content, LMS-embedded pages and portals</div></div></div>
+        <div class="ct"><i class="ti ti-video"></i><div><div class="ct-name">Video &amp; multimedia</div><div class="ct-desc">Captions, transcripts, audio descriptions</div></div></div>
+        <div class="ct"><i class="ti ti-puzzle"></i><div><div class="ct-name">Simulations &amp; interactives</div><div class="ct-desc">Keyboard navigation, focus states, ARIA roles</div></div></div>
+        <div class="ct"><i class="ti ti-plug-connected"></i><div><div class="ct-name">Third-party tools &amp; widgets</div><div class="ct-desc">Embedded tools, iframes, embedded assessments</div></div></div>
+        <div class="ct"><i class="ti ti-language"></i><div><div class="ct-name">Arabic-language content</div><div class="ct-desc">RTL, BIDI, diacritics — native evaluation capability</div></div></div>
+        <div class="ct"><i class="ti ti-arrows-right-left"></i><div><div class="ct-name">Bilingual content</div><div class="ct-desc">Mixed-language documents with correct direction handling</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EVALUATION DEEP DIVE -->
+  <div class="section bone">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">02</div><div>
+        <div class="sec-eyebrow">Evaluation methodology</div>
+        <h2>Layered evaluation. <em>Not just a scanner.</em></h2>
+        <p class="lead">The Haptic methodology is built around the reality that automated scanning catches only 30–40% of WCAG failures. The rest require structured human evaluation — and that is what makes our output defensible.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;">
+        <div style="padding:30px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+            <div style="width:40px;height:40px;border-radius:10px;background:var(--greenlt);display:flex;align-items:center;justify-content:center;"><i class="ti ti-cpu" style="color:var(--forest);font-size:20px;"></i></div>
+            <h3 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;">Automated detection</h3>
+          </div>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;margin-bottom:14px;">Machine-identifiable failures across all supported content types. Fast, systematic, consistent — covers the 30–40% of issues that can be detected programmatically.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0;">
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--forest);font-size:14px;"></i> Missing alt text &amp; empty headings</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--forest);font-size:14px;"></i> Colour contrast failures</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--forest);font-size:14px;"></i> Missing form labels &amp; ARIA attributes</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--forest);font-size:14px;"></i> Broken reading order in PDFs</li>
+          </ul>
+        </div>
+        <div style="padding:30px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+            <div style="width:40px;height:40px;border-radius:10px;background:var(--amberlt);display:flex;align-items:center;justify-content:center;"><i class="ti ti-users" style="color:var(--amberdk);font-size:20px;"></i></div>
+            <h3 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;">Human review</h3>
+          </div>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;margin-bottom:14px;">Trained accessibility specialists evaluate criteria requiring contextual judgment — the 60–70% that automation cannot reliably assess. This is what makes the output a defensible, standards-mapped conformance record.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0;">
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--amberdk);font-size:14px;"></i> Alt text quality and contextual accuracy</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--amberdk);font-size:14px;"></i> Caption accuracy and synchronisation</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--amberdk);font-size:14px;"></i> Cognitive load and reading level</li>
+            <li style="font-size:13px;color:#44444A;display:flex;gap:10px;align-items:center;padding:8px 0;border-top:0.5px solid var(--border);"><i class="ti ti-check" style="color:var(--amberdk);font-size:14px;"></i> Complex interaction accessibility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REPORTING -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">03</div><div>
+        <div class="sec-eyebrow">Reporting &amp; certification</div>
+        <h2>One assessment. <em>Documentation for every market.</em></h2>
+        <p class="lead">Haptic's reporting layer maps a single assessment to multiple regulatory frameworks simultaneously. Assess once. Document against the standards relevant to each market you operate in. Ship with the documentation each requires.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;">
+        <div style="padding:22px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <i class="ti ti-file-certificate" style="font-size:28px;color:var(--forest);margin-bottom:12px;display:block;margin-left:auto;margin-right:auto;"></i>
+          <div style="font-size:14px;font-weight:500;margin-bottom:4px;">VPAT / ACR</div>
+          <div style="font-size:12px;color:var(--mute);">Voluntary Product Accessibility Template — the standard for US procurement</div>
+        </div>
+        <div style="padding:22px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <i class="ti ti-clock" style="font-size:28px;color:var(--forest);margin-bottom:12px;display:block;margin-left:auto;margin-right:auto;"></i>
+          <div style="font-size:14px;font-weight:500;margin-bottom:4px;">Timestamped cert</div>
+          <div style="font-size:12px;color:var(--mute);">Version-specific, criteria-mapped, audit-ready certification</div>
+        </div>
+        <div style="padding:22px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <i class="ti ti-history" style="font-size:28px;color:var(--forest);margin-bottom:12px;display:block;margin-left:auto;margin-right:auto;"></i>
+          <div style="font-size:14px;font-weight:500;margin-bottom:4px;">Full audit trail</div>
+          <div style="font-size:12px;color:var(--mute);">Version history, remediation records, verified re-test results</div>
+        </div>
+        <div style="padding:22px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--paper);text-align:center;">
+          <i class="ti ti-world" style="font-size:28px;color:var(--forest);margin-bottom:12px;display:block;margin-left:auto;margin-right:auto;"></i>
+          <div style="font-size:14px;font-weight:500;margin-bottom:4px;">Multi-reg mapping</div>
+          <div style="font-size:12px;color:var(--mute);">ADA, EAA, AODA, TDRA, CST — one assessment, all outputs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band" style="background:var(--bone);">
+    <h2>Want to see the platform <em>with your content?</em></h2>
+    <p>We run demos with actual content samples from your catalogue — not generic screenshots.</p>
+    <div class="cta-actions"><button class="btn-amber" onclick="showPage('contact')">Request a demo <i class="ti ti-arrow-right"></i></button><button class="btn-ghost" onclick="showPage('howitworks')">See how it works</button></div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform. A Legato product.</p></div><div class="foot-col"><h4>Platform</h4><a>Evaluation</a><a>Remediation</a><a>Reporting</a><a>AI analysis</a></div><div class="foot-col"><h4>Explore</h4><a onclick="showPage('howitworks')">How it works</a><a onclick="showPage('audiences')">Who it's for</a><a onclick="showPage('arabic')">Arabic</a></div><div class="foot-col"><h4>Contact</h4><a onclick="showPage('contact')">Talk to us</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · A Legato product · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== HOW IT WORKS ==================== -->
+<div class="page" id="page-howitworks">
+  <div style="padding:72px 40px 56px;background:var(--bone);border-bottom:0.5px solid var(--border);">
+    <div class="section-inner">
+      <div class="eyebrow"><span class="rule"></span> The lifecycle</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;">Upload. Assess. Report. <em style="font-style:italic;color:var(--greenmd);">Remediate. Verify. Certify.</em></h1>
+      <p style="font-size:16px;color:var(--mute);max-width:600px;margin-top:20px;line-height:1.72;">Six stages. Each one feeds the next. The output is not an algorithm's confidence score — it is a defensible, standards-mapped conformance record.</p>
+    </div>
+  </div>
+  <div class="section white">
+    <div class="section-inner">
+      <div class="hw-steps">
+        <div class="hw-step">
+          <div class="hw-n">01</div>
+          <div>
+            <h3>Upload</h3>
+            <p>Content is ingested across all supported formats — PDFs, EPUB, HTML courses, SCORM/xAPI packages, video files, interactive simulations, and third-party embedded tools. Haptic creates a structured content inventory ready for assessment, with format detection and volume sizing so you know what you're dealing with before evaluation begins.</p>
+            <div class="hw-tags"><span class="hw-tag">PDF · EPUB · SCORM</span><span class="hw-tag">Video files</span><span class="hw-tag">API &amp; SFTP upload</span><span class="hw-tag">Bulk processing</span></div>
+          </div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-n">02</div>
+          <div>
+            <h3>Assess</h3>
+            <p>Layered evaluation combining automated detection of machine-identifiable failures with structured human review of criteria requiring contextual judgment. Haptic platform plus trained accessibility reviewers working in tandem — because neither alone is sufficient. Findings are mapped to specific WCAG 2.1 AA success criteria at the point of identification.</p>
+            <div class="hw-tags"><span class="hw-tag">Automated scanning</span><span class="hw-tag">Human specialist review</span><span class="hw-tag">WCAG 2.1 AA criteria mapping</span><span class="hw-tag">Arabic-language evaluation</span></div>
+          </div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-n">03</div>
+          <div>
+            <h3>Report</h3>
+            <p>Detailed, standards-aligned documentation — not a generic export. Findings are mapped to specific WCAG success criteria, severity classified (critical, major, minor), and accompanied by specific and actionable remediation guidance. VPAT / ACR-level output, exportable and stakeholder-ready for procurement teams, legal review, and institutional governance.</p>
+            <div class="hw-tags"><span class="hw-tag">VPAT / ACR output</span><span class="hw-tag">Severity classification</span><span class="hw-tag">Actionable guidance</span><span class="hw-tag">Multi-reg documentation</span></div>
+          </div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-n">04</div>
+          <div>
+            <h3>Remediate</h3>
+            <p>Issues are prioritised by severity and ownership is assigned — across individuals, teams, and external vendors. Progress is tracked. Deadlines are set. Haptic is designed for the distributed reality of content production: the instructional designer, the developer, the legal team and the external production vendor may all have separate responsibilities in the same remediation workflow. Re-testing and sign-off functionality closes the loop on each fix.</p>
+            <div class="hw-tags"><span class="hw-tag">Ownership assignment</span><span class="hw-tag">Priority queue</span><span class="hw-tag">Deadline tracking</span><span class="hw-tag">Multi-team workflow</span><span class="hw-tag">Re-test on fix</span></div>
+          </div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-n">05</div>
+          <div>
+            <h3>Verify</h3>
+            <p>Remediated content is re-evaluated against the same criteria used in the original assessment. This is not a self-certification step. The same combination of automated and human review is applied — confirming that fixes are complete and conformant, not assumed. Confirmed conformance with documented evidence is the output.</p>
+            <div class="hw-tags"><span class="hw-tag">Re-evaluation against original criteria</span><span class="hw-tag">Human sign-off</span><span class="hw-tag">Documented evidence</span></div>
+          </div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-n">06</div>
+          <div>
+            <h3>Certify</h3>
+            <p>Verified content receives formal accessibility certification — timestamped, criteria-mapped, version-specific, audit-ready. This is the output a publisher needs to answer an RFP accessibility question with evidence instead of a promise. It is the documentation an institution needs when a student files a complaint or a federal audit is initiated. Defensible certification of accessibility readiness.</p>
+            <div class="hw-tags"><span class="hw-tag">Timestamped certificate</span><span class="hw-tag">Version-specific</span><span class="hw-tag">Criteria-mapped</span><span class="hw-tag">Audit-ready</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="cta-band" style="background:var(--bone);">
+    <h2>Ready to run your <em>first assessment?</em></h2>
+    <p>Tell us about your content catalogue and we'll scope a pilot — a structured first assessment with full reporting and remediation guidance.</p>
+    <div class="cta-actions"><button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button><button class="btn-ghost" onclick="showPage('platform')">Back to platform</button></div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform. A Legato product.</p></div><div class="foot-col"><h4>The lifecycle</h4><a>Upload</a><a>Assess</a><a>Report</a><a>Remediate · Verify · Certify</a></div><div class="foot-col"><h4>Explore</h4><a onclick="showPage('platform')">Platform</a><a onclick="showPage('audiences')">Who it's for</a><a onclick="showPage('regulatory')">Regulatory</a></div><div class="foot-col"><h4>Contact</h4><a onclick="showPage('contact')">Talk to us</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · A Legato product · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== AUDIENCES ==================== -->
+<div class="page" id="page-audiences">
+  <div style="padding:72px 40px 56px;background:var(--bone);border-bottom:0.5px solid var(--border);">
+    <div class="section-inner">
+      <div class="eyebrow"><span class="rule"></span> Who uses Haptic</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;">Every organisation that <em style="font-style:italic;color:var(--greenmd);">ships digital learning content</em>.</h1>
+      <p style="font-size:16px;color:var(--mute);max-width:600px;margin-top:20px;line-height:1.72;">The content exists. The access may not. Haptic serves every organisation where that gap is consequential.</p>
+    </div>
+  </div>
+
+  <!-- PUBLISHERS -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">01</div><div>
+        <div class="sec-eyebrow">Academic publishers</div>
+        <h2>Accessibility as a <em>production standard</em>.</h2>
+        <p class="lead">A publisher with a catalogue of 10,000 titles that has never embedded accessibility into its production workflow does not have a compliance problem. It has an infrastructure problem. Remediating content retroactively, title by title, against a legal deadline, is extraordinarily expensive.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;">
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <div style="font-size:11px;color:var(--faint);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">The problem</div>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:400;margin-bottom:12px;">Production pipelines without accessibility</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">Content designed, authored and delivered with no accessibility check at any stage. The first evaluation happens when an institution's legal team flags it — by which point it is already in students' hands.</p>
+        </div>
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--greenxl);border-color:rgba(15,31,16,0.15);">
+          <div style="font-size:11px;color:var(--greenmd);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">The Haptic approach</div>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:400;margin-bottom:12px;">Assessment embedded in the pipeline</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">When assessment becomes part of intake, the cost per title drops dramatically compared to retroactive remediation. Problems are caught before the file is finalised, before it is delivered to an institution, before a student encounters it.</p>
+        </div>
+      </div>
+      <div class="pull-quote" style="margin-top:32px;">
+        <div class="pq-mark">"</div>
+        <div class="pq-text">Instead of responding to an RFP accessibility question with a promise to investigate, a publisher using Haptic can respond with a <em>verified Accessibility Conformance Report</em> for the specific content under consideration. In competitive institutional sales, that is not a minor advantage. It is a different category of credibility.</div>
+        <div class="pq-source">Haptic · Publisher value proposition</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INSTITUTIONS -->
+  <div class="section bone">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">02</div><div>
+        <div class="sec-eyebrow">Universities &amp; colleges</div>
+        <h2>Accessibility as a <em>governance standard</em>.</h2>
+        <p class="lead">For institutions, Haptic operates at two levels simultaneously: what you are legally required to demonstrate, and what your students actually experience. The legal obligation is clear. The student experience argument is more important.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;">
+        <div style="padding:26px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <i class="ti ti-shield-check" style="font-size:26px;color:var(--forest);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;margin-bottom:10px;">Legal defensibility</h4>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">"We assessed it against WCAG 2.1 AA criteria using a structured evaluation process, documented the findings, remediated the gaps, and have the verification records" — that is a defensible position. "We believed it was accessible" is not.</p>
+        </div>
+        <div style="padding:26px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <i class="ti ti-checklist" style="font-size:26px;color:var(--forest);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;margin-bottom:10px;">Procurement validation</h4>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">Before a third-party tool is deployed to 30,000 students. Before a courseware package is integrated into next term's curriculum. Haptic provides a structured, verifiable answer to the question every institution should be asking: does this actually work for everyone?</p>
+        </div>
+        <div style="padding:26px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <i class="ti ti-users" style="font-size:26px;color:var(--forest);margin-bottom:14px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;margin-bottom:10px;">Student experience</h4>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">Institutions spend significant resources on content to improve learning outcomes. Every piece of inaccessible content is a partial or total negation of that investment for a portion of the student population. This is not a disability services issue. It is a core educational quality issue.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORPORATE L&D -->
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">03</div><div>
+        <div class="sec-eyebrow">Corporate L&amp;D teams</div>
+        <h2>Workplace learning has the <em>same obligations</em>.</h2>
+        <p class="lead">Workplace learning accessibility is not a future consideration. Every employee with a disability attempting to complete your compliance training, onboarding programme or skills course deserves content that actually works for them.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px;">
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <i class="ti ti-scale" style="font-size:26px;color:var(--forest);margin-bottom:14px;display:block;"></i>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:400;margin-bottom:10px;">Legal context</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">ADA and Section 504 apply to employer-provided training. UK Equality Act. EU accessibility directives. The regulatory environment for corporate content is the same as for academic content — and enforcement is accelerating.</p>
+        </div>
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <i class="ti ti-building-factory-2" style="font-size:26px;color:var(--forest);margin-bottom:14px;display:block;"></i>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:400;margin-bottom:10px;">Operational scale</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">Large organisations run SCORM content libraries of thousands of modules across multiple LMS platforms — often built across many years by many vendors. Haptic's bulk processing and managed workflow are designed for that reality.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GCC SECTION -->
+  <div class="section dark">
+    <svg class="art" viewBox="0 0 1200 480" aria-hidden="true">
+      <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04">
+        <circle cx="1050" cy="240" r="200"></circle><circle cx="1050" cy="240" r="120"></circle>
+      </g>
+    </svg>
+    <div class="section-inner layer">
+      <div class="sec-head"><div class="sec-num" style="color:#4A6A4B;">04</div><div>
+        <div class="sec-eyebrow" style="color:rgba(245,184,0,0.8);">UAE &amp; KSA</div>
+        <h2 style="color:var(--bone);">Building for <em style="color:var(--amber);">national visions</em>.</h2>
+        <p class="lead" style="color:rgba(255,255,255,0.6);">Haptic is not arriving in this region to audit institutions against a foreign standard. It is arriving as a platform that can help UAE and KSA institutions build and verify the accessible digital education ecosystems their own national visions demand.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px;position:relative;z-index:1;">
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:14px;padding:28px;">
+          <div style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:400;color:var(--bone);margin-bottom:14px;">🇦🇪 United Arab Emirates</div>
+          <p style="font-size:13.5px;color:rgba(255,255,255,0.55);line-height:1.65;margin-bottom:16px;">The UAE has made inclusion — the empowerment of People of Determination — a formal national commitment backed by policy, infrastructure and institutional accountability. The TDRA's digital accessibility guidelines and Smart Dubai's service standards are operational frameworks that institutions operating in the UAE are expected to align with.</p>
+          <p style="font-size:13.5px;color:rgba(255,255,255,0.55);line-height:1.65;">For branch campus universities — NYU, Sorbonne, Heriot-Watt — Haptic offers a single platform that satisfies the accessibility obligations of the home institution (ADA, EAA) while simultaneously aligning with UAE institutional quality expectations.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:14px;padding:28px;">
+          <div style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:400;color:var(--bone);margin-bottom:14px;">🇸🇦 Kingdom of Saudi Arabia</div>
+          <p style="font-size:13.5px;color:rgba(255,255,255,0.55);line-height:1.65;margin-bottom:16px;">Saudi Vision 2030's Human Capability Development Program is a funded, monitored national programme with specific targets for education quality and digital readiness. NEOM represents an opportunity to build educational infrastructure accessible by default. The institutions and publishers that build to standard now will not face the disruption of retroactive compliance later.</p>
+          <p style="font-size:13.5px;color:rgba(255,255,255,0.55);line-height:1.65;">Major institutions — King Abdulaziz University, King Saud University, KAUST — are building digital learning ecosystems at scale. Arabic-language platforms including Edraak and Rwaq serve millions of learners across the Arab world.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band" style="background:var(--bone);">
+    <h2>Which audience <em>is yours?</em></h2>
+    <p>Tell us your organisation type and content catalogue. We'll show you exactly what Haptic would do for you.</p>
+    <div class="cta-actions"><button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button></div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform. A Legato product.</p></div><div class="foot-col"><h4>Audiences</h4><a>Publishers</a><a>Universities</a><a>Corporate L&amp;D</a><a>UAE &amp; KSA</a></div><div class="foot-col"><h4>Explore</h4><a onclick="showPage('platform')">Platform</a><a onclick="showPage('regulatory')">Regulatory</a><a onclick="showPage('arabic')">Arabic</a></div><div class="foot-col"><h4>Contact</h4><a onclick="showPage('contact')">Talk to us</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== REGULATORY ==================== -->
+<div class="page" id="page-regulatory">
+  <div style="padding:72px 40px 56px;background:var(--forest);position:relative;overflow:hidden;">
+    <svg class="art" viewBox="0 0 1200 400" aria-hidden="true">
+      <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.05">
+        <circle cx="1000" cy="200" r="180"></circle><circle cx="1000" cy="200" r="110"></circle><circle cx="1000" cy="200" r="40"></circle>
+      </g>
+    </svg>
+    <div class="section-inner layer">
+      <div class="eyebrow light"><span class="rule"></span> The regulatory reality</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;color:var(--bone);">A global standard is <em style="font-style:italic;color:var(--amber);">taking shape</em>.</h1>
+      <p style="font-size:16px;color:rgba(255,255,255,0.6);max-width:600px;margin-top:20px;line-height:1.72;">What began as civil rights legislation in the United States has become a global regulatory convergence around a single technical benchmark: WCAG 2.1 Level AA. Whether your institution operates in a jurisdiction with a firm mandate or one still developing its framework — the direction is unmistakable.</p>
+    </div>
+  </div>
+
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">01</div><div>
+        <div class="sec-eyebrow">Jurisdiction by jurisdiction</div>
+        <h2>The mandate is <em>global and growing</em>.</h2>
+      </div></div>
+      <div class="reg-grid" style="margin-top:44px;background:none;">
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🇺🇸</div>
+          <h4>United States</h4>
+          <div class="rstd">WCAG 2.1 AA — DOJ mandated</div>
+          <p>ADA Title II regulations adopted WCAG 2.1 AA as the enforceable standard. Section 504 of the Rehabilitation Act applies to institutions receiving federal funding. The Department of Justice has made clear that "we believed it was accessible" is not a defensible position.</p>
+          <span class="rtag">Active mandate</span>
+        </div>
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🇪🇺</div>
+          <h4>European Union</h4>
+          <div class="rstd">WCAG 2.1 AA / EN 301 549</div>
+          <p>European Accessibility Act (EAA) effective June 2025 — applies to e-learning platforms and digital services. Public Sector Bodies Accessibility Regulations monitored by Government Digital Service. EN 301 549 is the technical standard.</p>
+          <span class="rtag">Active — June 2025</span>
+        </div>
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🇦🇪</div>
+          <h4>United Arab Emirates</h4>
+          <div class="rstd">WCAG 2.1 AA — TDRA aligned</div>
+          <p>Federal Law No. 29 of 2006 (Rights of People of Determination). TDRA Digital Accessibility Guidelines. Smart Dubai digital service standards. UAE National Policy for Empowering People of Determination. UAE Vision 2031 institutional imperative.</p>
+          <span class="rtag">Active framework</span>
+        </div>
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🇸🇦</div>
+          <h4>Kingdom of Saudi Arabia</h4>
+          <div class="rstd">WCAG 2.1 AA — CST advancing</div>
+          <p>Royal Decree M/37 (Disability Law). CST Digital Accessibility Framework — advancing. Vision 2030 Human Capability Development Program. The regulatory environment is moving rapidly; institutions building to standard now avoid retroactive compliance disruption.</p>
+          <span class="rtag">Growing framework</span>
+        </div>
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🇨🇦</div>
+          <h4>Canada</h4>
+          <div class="rstd">WCAG 2.0/2.1 AA</div>
+          <p>AODA (Ontario) — WCAG 2.0 AA since 2021. Accessible Canada Act expanding federally — target: barrier-free Canada by 2040. Both apply to e-learning platforms and digital education services.</p>
+          <span class="rtag">Active mandate</span>
+        </div>
+        <div class="reg" style="background:var(--forest);">
+          <div class="rflag">🌍</div>
+          <h4>Global</h4>
+          <div class="rstd">WCAG 2.1 AA — 186 nations</div>
+          <p>UN Convention on the Rights of Persons with Disabilities (CRPD) — ratified by 186 nations, WCAG 2.1 AA aligned. Australia's Disability Discrimination Act consistently treats WCAG 2.1 AA as the reasonable standard. The international direction is unmistakable.</p>
+          <span class="rtag">Global convergence</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THE PROACTIVE ARGUMENT -->
+  <div class="section bone">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">02</div><div>
+        <div class="sec-eyebrow">The case for acting now</div>
+        <h2>The organisations scrambling now <em>waited too long</em>.</h2>
+        <p class="lead">For institutions and publishers in markets where no enforceable mandate currently exists, the natural response is: we will address it when we need to. That response is understandable. It is also a choice — made on behalf of every student with a disability currently using your platform today.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;">
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);">
+          <div style="font-size:11px;color:var(--faint);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">Reactive approach</div>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;margin-bottom:12px;">Wait for the mandate</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">Retroactive remediation of thousands of files under legal pressure. Direct production cost, delayed revenue, reputational damage, relationship strain with institutional clients whose legal teams you have created problems for. Legislation follows established practice — those who were ready, prepared before the mandate.</p>
+        </div>
+        <div style="padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--greenxl);">
+          <div style="font-size:11px;color:var(--greenmd);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">Proactive approach</div>
+          <h3 style="font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:400;margin-bottom:12px;">Build it into the pipeline</h3>
+          <p style="font-size:13.5px;color:var(--mute);line-height:1.65;">When assessment and remediation become part of the production pipeline, the cost per title drops dramatically. Problems caught before finalisation are cheap. Problems caught by an institution's legal team are not. And accessible content is better content — for every learner, not just those with disabilities.</p>
+        </div>
+      </div>
+      <div style="margin-top:28px;padding:28px;border:0.5px solid var(--border-med);border-radius:14px;background:var(--paper);border-left:3px solid var(--amber);">
+        <p style="font-size:15px;color:var(--ink);line-height:1.7;font-style:italic;">"Beyond the economics, there is a simpler argument. Accessible content is better content. Captions help non-native speakers. Clear document structure helps every reader navigate complex material faster. Well-tagged PDFs are more searchable, more portable, and more durable across devices and platforms. Accessibility is not a constraint on quality. It is a dimension of it."</p>
+        <div style="font-size:11px;color:var(--faint);margin-top:12px;text-transform:uppercase;letter-spacing:0.08em;">Haptic · Product information sheet · 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band" style="background:var(--bone);">
+    <h2>Which regulations apply <em>to your organisation?</em></h2>
+    <p>Tell us your markets and content types — we'll map the specific obligations and show you what Haptic provides for each.</p>
+    <div class="cta-actions"><button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button><button class="btn-ghost" onclick="showPage('arabic')">Arabic accessibility</button></div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform. A Legato product.</p></div><div class="foot-col"><h4>Regulatory</h4><a>United States</a><a>European Union</a><a>UAE &amp; KSA</a><a>Global</a></div><div class="foot-col"><h4>Explore</h4><a onclick="showPage('platform')">Platform</a><a onclick="showPage('audiences')">Who it's for</a><a onclick="showPage('arabic')">Arabic</a></div><div class="foot-col"><h4>Contact</h4><a onclick="showPage('contact')">Talk to us</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== ARABIC ==================== -->
+<div class="page" id="page-arabic">
+  <div style="padding:72px 40px 56px;background:var(--ink);position:relative;overflow:hidden;">
+    <svg class="art" viewBox="0 0 1200 400" aria-hidden="true">
+      <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04">
+        <path d="M1100 50 C 900 50 800 200 600 200 S 300 350 100 350" stroke-dasharray="6 4"></path>
+      </g>
+    </svg>
+    <div class="section-inner layer">
+      <div class="eyebrow light"><span class="rule"></span> A named capability, not a roadmap item</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;color:var(--bone);">Arabic-language accessibility. <em style="font-style:italic;color:var(--amber);">Built in.</em></h1>
+      <p style="font-size:16px;color:rgba(255,255,255,0.6);max-width:640px;margin-top:20px;line-height:1.72;">Arabic is the native language of over 400 million people — the primary language of instruction across 22 countries. Most accessibility evaluation tools were designed for left-to-right, Latin-script content. Haptic addresses Arabic-language accessibility as a structured, named component of the evaluation process.</p>
+    </div>
+  </div>
+
+  <div class="section white">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:var(--forest);">01</div><div>
+        <div class="sec-eyebrow">Core technical challenges</div>
+        <h2>Four problems most tools <em>leave unresolved</em>.</h2>
+        <p class="lead">The structural and technical requirements of accessible Arabic-language content are distinct. They require specific expertise to evaluate correctly — not a generic WCAG scanner with Arabic support bolted on.</p>
+      </div></div>
+      <div class="arabic-grid">
+        <div class="ar-challenge">
+          <div class="arc-title">Right-to-Left reading order</div>
+          <div class="arc-impact"><i class="ti ti-alert-triangle" style="font-size:13px;color:var(--amberdk);"></i> Screen readers read in the wrong direction</div>
+          <p>PDF tag trees and HTML documents must specify RTL direction at the document level and maintain it throughout. Most export tools default to LTR — producing incoherent or reversed output for screen reader users accessing Arabic content.</p>
+        </div>
+        <div class="ar-challenge">
+          <div class="arc-title">Arabic typography &amp; diacritics</div>
+          <div class="arc-impact"><i class="ti ti-alert-triangle" style="font-size:13px;color:var(--amberdk);"></i> Diacritics omitted or misread by AT</div>
+          <p>Arabic diacritical marks (tashkeel/harakat) are semantically significant — they change word meaning and pronunciation. Inaccessible handling of diacritics means assistive technology users receive content stripped of meaning-bearing markers.</p>
+        </div>
+        <div class="ar-challenge">
+          <div class="arc-title">Bidirectional (BIDI) text</div>
+          <div class="arc-impact"><i class="ti ti-alert-triangle" style="font-size:13px;color:var(--amberdk);"></i> Mixed-language content renders in wrong order</div>
+          <p>Academic content mixing Arabic with English, mathematical notation or technical terminology requires correct BIDI algorithm implementation in both documents and web interfaces. Without it, mathematical expressions and citations become unreadable.</p>
+        </div>
+        <div class="ar-challenge">
+          <div class="arc-title">Arabic video captions &amp; transcripts</div>
+          <div class="arc-impact"><i class="ti ti-alert-triangle" style="font-size:13px;color:var(--amberdk);"></i> Automated transcription accuracy far below English</div>
+          <p>Automated transcription tools have significantly lower accuracy for Arabic than for English — compounded by significant dialectal variation across the region. Deaf and hard-of-hearing learners receive inaccurate or absent text representations of spoken content.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section dark">
+    <div class="section-inner">
+      <div class="sec-head"><div class="sec-num" style="color:#4A6A4B;">02</div><div>
+        <div class="sec-eyebrow" style="color:rgba(245,184,0,0.8);">How Haptic addresses it</div>
+        <h2 style="color:var(--bone);">Specialist evaluation for <em style="color:var(--amber);">every Arabic challenge</em>.</h2>
+        <p class="lead" style="color:rgba(255,255,255,0.6);">Haptic's Arabic capability is not a future roadmap item. It is a present, structured capability delivered by trained evaluators with native Arabic language competency and deep accessibility expertise.</p>
+      </div></div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px;position:relative;z-index:1;">
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:13px;padding:26px;">
+          <i class="ti ti-direction" style="font-size:24px;color:var(--amber);margin-bottom:12px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:400;color:var(--bone);margin-bottom:8px;">RTL direction evaluation</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Structured assessment of document-level and element-level direction specification — ensuring tag trees and HTML correctly declare RTL and maintain it throughout.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:13px;padding:26px;">
+          <i class="ti ti-a-b" style="font-size:24px;color:var(--amber);margin-bottom:12px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:400;color:var(--bone);margin-bottom:8px;">BIDI implementation review</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Human evaluation of bidirectional content — mixed Arabic/English text, mathematical expressions, technical terminology — for correct rendering and reading order.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:13px;padding:26px;">
+          <i class="ti ti-subtitle" style="font-size:24px;color:var(--amber);margin-bottom:12px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:400;color:var(--bone);margin-bottom:8px;">Arabic caption review</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">Native Arabic-speaking reviewers assess caption accuracy — addressing the automated transcription accuracy gap and dialectal variation that tools cannot handle reliably.</p>
+        </div>
+        <div style="border:0.5px solid rgba(255,255,255,0.12);border-radius:13px;padding:26px;">
+          <i class="ti ti-file-certificate" style="font-size:24px;color:var(--amber);margin-bottom:12px;display:block;"></i>
+          <h4 style="font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:400;color:var(--bone);margin-bottom:8px;">Multi-framework reporting</h4>
+          <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6;">For cross-jurisdictional organisations — documentation aligned to both international standards (WCAG 2.1 AA) and regional frameworks (TDRA, CST) in a single assessment cycle.</p>
+        </div>
+      </div>
+      <div style="margin-top:32px;padding:24px 28px;border:0.5px solid rgba(245,184,0,0.25);border-radius:12px;background:rgba(245,184,0,0.06);position:relative;z-index:1;">
+        <p style="font-size:14px;color:rgba(255,255,255,0.7);line-height:1.65;"><strong style="color:var(--amber);">Featured market:</strong> UAE and KSA — with specific capability for Arabic-language content (RTL, BIDI, diacritics, captioning) and multi-framework reporting for cross-jurisdictional organisations.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band" style="background:var(--bone);">
+    <h2>Arabic content that <em>works for every learner</em>.</h2>
+    <p>Tell us about your Arabic-language content catalogue — PDFs, videos, eLearning — and we'll scope the right evaluation approach.</p>
+    <div class="cta-actions"><button class="btn-amber" onclick="showPage('contact')">Talk to us <i class="ti ti-arrow-right"></i></button><button class="btn-ghost" onclick="showPage('regulatory')">UAE &amp; KSA regulatory context</button></div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform. A Legato product.</p></div><div class="foot-col"><h4>Arabic</h4><a>RTL reading order</a><a>BIDI text</a><a>Captions &amp; transcripts</a><a>Multi-reg reporting</a></div><div class="foot-col"><h4>Explore</h4><a onclick="showPage('platform')">Platform</a><a onclick="showPage('regulatory')">Regulatory</a><a onclick="showPage('audiences')">Who it's for</a></div><div class="foot-col"><h4>Contact</h4><a onclick="showPage('contact')">Talk to us</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · haptic.io</span><span>Privacy · Terms</span></div></div></footer>
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+<div class="page" id="page-contact">
+  <div style="padding:72px 40px 56px;background:var(--bone);border-bottom:0.5px solid var(--border);">
+    <div class="section-inner">
+      <div class="eyebrow"><span class="rule"></span> Get in touch</div>
+      <h1 style="font-family:'Fraunces',Georgia,serif;font-size:50px;font-weight:400;letter-spacing:-0.025em;line-height:1.06;">Every learner deserves content that <em style="font-style:italic;color:var(--greenmd);">works for them</em>.</h1>
+      <p style="font-size:16px;color:var(--mute);max-width:560px;margin-top:20px;line-height:1.72;">Tell us about your content catalogue, your markets and your accessibility challenge. We'll tell you exactly what Haptic can do for you — and be honest where a different approach is needed.</p>
+    </div>
+  </div>
+  <div class="section white">
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Start with a conversation.</h3>
+          <p>We work with publishers, universities and L&amp;D teams. Tell us your organisation type and content scale — we'll make sure the first conversation is with someone who understands your context.</p>
+          <div class="contact-detail"><div class="cd-icon"><i class="ti ti-mail"></i></div><div><div class="cd-label">Email</div><div class="cd-val">contact@haptic.io</div></div></div>
+          <div class="contact-detail"><div class="cd-icon"><i class="ti ti-map-pin"></i></div><div><div class="cd-label">Based in</div><div class="cd-val">Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai</div></div></div>
+          <div style="margin-top:28px;padding:22px;border:0.5px solid var(--border-med);border-radius:12px;background:var(--greenxl);">
+            <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--greenmd);margin-bottom:10px;font-weight:500;">Pilot programme</div>
+            <p style="font-size:14px;color:var(--mute);line-height:1.62;">For organisations assessing Haptic before a full engagement — we offer structured pilot assessments of a defined content sample, with full reporting and remediation guidance. Mention it in your message.</p>
+          </div>
+          <div style="margin-top:14px;padding:22px;border:0.5px solid rgba(245,184,0,0.3);border-radius:12px;background:var(--amberlt);">
+            <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--amberdk);margin-bottom:10px;font-weight:500;">Arabic content</div>
+            <p style="font-size:14px;color:var(--mute);line-height:1.62;">If you have Arabic-language content — PDFs, eLearning, video — please mention it. We'll ensure the right specialist is on the first call.</p>
+          </div>
+        </div>
+        <div>
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-group"><label>First name</label><input name="first_name" type="text" placeholder="Your first name"></div>
+              <div class="form-group"><label>Last name</label><input name="last_name" type="text" placeholder="Your last name"></div>
+            </div>
+            <div class="form-group"><label>Work email</label><input name="reply_to" type="email" placeholder="you@organisation.com"></div>
+            <div class="form-group"><label>Organisation</label><input name="organisation" type="text" placeholder="Publisher, university or company name"></div>
+            <div class="form-group">
+              <label>Organisation type</label>
+              <select name="organisation_type">
+                <option value="">Select one</option>
+                <option>Academic publisher</option>
+                <option>University or college</option>
+                <option>Corporate L&amp;D team</option>
+                <option>EdTech platform</option>
+                <option>Government or ministry</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Primary content type</label>
+              <select name="primary_content_type">
+                <option value="">Select one</option>
+                <option>PDF documents (academic / educational)</option>
+                <option>eLearning / SCORM packages</option>
+                <option>Video lectures and multimedia</option>
+                <option>EPUB / digital textbooks</option>
+                <option>Arabic-language content</option>
+                <option>Mixed / multiple types</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Tell us about your accessibility challenge</label><textarea name="message" placeholder="What's the scale of your content catalogue? Which markets do you operate in? What's driving this — regulatory, procurement, or proactive quality? Any Arabic-language content?"></textarea></div>
+            <button type="submit" class="btn-amber" style="width:100%;justify-content:center;">Send message <i class="ti ti-arrow-right"></i></button>
+            <p class="form-note">We reply within one business day. For urgent enquiries, email contact@haptic.io directly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer><div class="foot-inner"><div class="foot-top"><div class="foot-brand"><div class="fb">hap<span class="fa">t</span>ic</div><p>Enterprise accessibility platform for publishers, universities and L&amp;D teams. A Legato product.</p></div><div class="foot-col"><h4>Platform</h4><a onclick="showPage('platform')">Capabilities</a><a onclick="showPage('howitworks')">How it works</a><a onclick="showPage('arabic')">Arabic</a></div><div class="foot-col"><h4>Company</h4><a onclick="showPage('audiences')">Who it's for</a><a onclick="showPage('regulatory')">Regulatory</a><a>Legato</a></div><div class="foot-col"><h4>Contact</h4><a>contact@haptic.io</a><a>Dubai · Pune</a></div></div><div class="foot-bottom"><span>© 2026 Haptic · A Legato product · haptic.io</span><span>haptic.io</span></div></div></footer>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><i class="ti ti-check"></i> <span id="toast-msg">Message sent!</span></div>
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script src="emailjs-config.js"></script>
+<script src="haptic.js"></script>
+
+
+</body>
+
+
+
+
+
